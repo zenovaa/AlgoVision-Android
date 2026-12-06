@@ -1,2 +1,6 @@
-plugins { id 'com.android.application' version '8.7.3' apply false }
-
+plugins { id 'com.android.application' }
+android {
+ namespace 'com.algovision.app'
+ compileSdk 35
+ defaultConfig { applicationId 'com.algovision.app'; minSdk 26; targetSdk 34; versionCode 1; versionName '1.0.0' }
+}
